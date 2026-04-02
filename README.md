@@ -1,7 +1,5 @@
 # Binance OHLCV Data Downloader
 
-![App Mockup](file:///C:/Users/EngRe/.gemini/antigravity/brain/510437ce-47bd-4d2e-b778-5d46b03f2bfd/downloader_mockup_png_1775144412177.png)
-
 A modern, responsive desktop application built with Python and CustomTkinter to automate the downloading of historical OHLCV (Open, High, Low, Close, Volume) cryptocurrency market data from Binance.
 
 ## Features
